@@ -37,7 +37,7 @@ def _find_org_dirs(base: Path) -> list[Path]:
 
 def _encode_cwd(cwd: str) -> str:
     """将工作目录路径编码为 .claude/projects 下的目录名格式。"""
-    return cwd.replace("/", "-")
+    return cwd.replace("/", "-").replace("_", "-")
 
 
 def _find_transcript(session: dict) -> str:
